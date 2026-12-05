@@ -10,7 +10,7 @@ x-dev-hardening: &dev-hardening
 services:
   postgres:
     <<: *dev-hardening
-    image: postgres:17-bookworm@sha256:639ab7ceb90e13123085b741fb31ef493fba25463002f6da665352e7b534b652
+    image: postgres:19-bookworm@sha256:f8b826440669ad283328d2ac8326682539eddd91867904ad5abf4ec19269d241
     environment:
       POSTGRES_USER: ${PG_SUPERUSER:?run pnpm env:init}
       POSTGRES_PASSWORD: ${PG_SUPERPASSWORD:?run pnpm env:init}
