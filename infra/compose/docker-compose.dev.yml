@@ -68,7 +68,7 @@ services:
   clamav:
     <<: *dev-hardening
     profiles: [photos]
-    image: clamav/clamav@sha256:a5f03c12a79dbe9f6d8a527b6bb1ea053fa8dd061d3738a26897f055ee2d9303
+    image: clamav/clamav@sha256:cc5dfc094ba3afcec914ce00a860e9263d24ac6625131fc69c943cdd2bae5f56
     environment:
       CLAMAV_NO_FRESHCLAMD: 'true'
     ports: ['127.0.0.1:3310:3310']
